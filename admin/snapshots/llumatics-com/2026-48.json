@@ -1,0 +1,517 @@
+{
+  "generated": "2026-11-30T19:51:28.485256Z",
+  "period": {
+    "start": "2026-11-23",
+    "end": "2026-11-29"
+  },
+  "total": 97,
+  "total_unique": 0,
+  "hits_by_day": [
+    {
+      "date": "2026-11-23",
+      "count": 20
+    },
+    {
+      "date": "2026-11-24",
+      "count": 7
+    },
+    {
+      "date": "2026-11-25",
+      "count": 25
+    },
+    {
+      "date": "2026-11-26",
+      "count": 13
+    },
+    {
+      "date": "2026-11-27",
+      "count": 21
+    },
+    {
+      "date": "2026-11-28",
+      "count": 11
+    }
+  ],
+  "hits": [
+    {
+      "path": "/tallers",
+      "count": 11
+    },
+    {
+      "path": "/",
+      "count": 11
+    },
+    {
+      "path": "/es/sobre",
+      "count": 6
+    },
+    {
+      "path": "/es/tallers",
+      "count": 6
+    },
+    {
+      "path": "/es",
+      "count": 6
+    },
+    {
+      "path": "/es/aprender-a-revelar",
+      "count": 5
+    },
+    {
+      "path": "/tallers/fonaments-iniciacio-puntual",
+      "count": 3
+    },
+    {
+      "path": "/tallers/revelat-bn",
+      "count": 3
+    },
+    {
+      "path": "/agenda",
+      "count": 3
+    },
+    {
+      "path": "/es/contacte",
+      "count": 3
+    },
+    {
+      "path": "/en/sobre",
+      "count": 2
+    },
+    {
+      "path": "/tallers/retrat-gran-format",
+      "count": 2
+    },
+    {
+      "path": "/es/tallers/revelat-bn",
+      "count": 2
+    },
+    {
+      "path": "/en/tallers/caffenol",
+      "count": 2
+    },
+    {
+      "path": "/en/tallers/iniciacio-revelat",
+      "count": 2
+    },
+    {
+      "path": "/blog/caffenol-revelar-amb-cafe",
+      "count": 2
+    },
+    {
+      "path": "/en/agenda",
+      "count": 2
+    },
+    {
+      "path": "/es/agenda",
+      "count": 2
+    },
+    {
+      "path": "/espais",
+      "count": 2
+    },
+    {
+      "path": "/llumatics-web/en/tallers/fotollibre",
+      "count": 1
+    },
+    {
+      "path": "/es/blog/postals-cianotipia-nadal",
+      "count": 1
+    },
+    {
+      "path": "/tallers/quin-curs-em-conve",
+      "count": 1
+    },
+    {
+      "path": "/en/tallers/wineol",
+      "count": 1
+    },
+    {
+      "path": "/en/tallers/copies-en-paper",
+      "count": 1
+    },
+    {
+      "path": "/es/tallers/revelat-i-positivat",
+      "count": 1
+    },
+    {
+      "path": "/tallers/fonaments-iniciacio-puntual/privat",
+      "count": 1
+    },
+    {
+      "path": "/en/tallers",
+      "count": 1
+    },
+    {
+      "path": "/tallers/fotografia-de-carrer",
+      "count": 1
+    },
+    {
+      "path": "/es/tallers/edicio-imatges-fotoquimiques",
+      "count": 1
+    },
+    {
+      "path": "/tallers/edicio-imatges-fotoquimiques",
+      "count": 1
+    }
+  ],
+  "by_section": {
+    "tallers": 43,
+    "inici": 18,
+    "sobre": 8,
+    "aprender-a-revelar": 5,
+    "agenda": 7,
+    "contacte": 5,
+    "blog": 4,
+    "espais": 3,
+    "llumatics-web": 1,
+    "regala": 2,
+    "gracies": 1
+  },
+  "pages_daily": {
+    "/tallers": {
+      "2026-11-23": 3,
+      "2026-11-25": 3,
+      "2026-11-26": 1,
+      "2026-11-27": 2,
+      "2026-11-28": 2
+    },
+    "/": {
+      "2026-11-23": 2,
+      "2026-11-24": 3,
+      "2026-11-25": 2,
+      "2026-11-26": 3,
+      "2026-11-27": 1
+    },
+    "/es/sobre": {
+      "2026-11-25": 1,
+      "2026-11-26": 2,
+      "2026-11-27": 3
+    },
+    "/es/tallers": {
+      "2026-11-24": 1,
+      "2026-11-25": 3,
+      "2026-11-27": 2
+    },
+    "/es": {
+      "2026-11-23": 1,
+      "2026-11-24": 1,
+      "2026-11-25": 2,
+      "2026-11-26": 1,
+      "2026-11-27": 1
+    },
+    "/es/aprender-a-revelar": {
+      "2026-11-23": 4,
+      "2026-11-28": 1
+    },
+    "/tallers/fonaments-iniciacio-puntual": {
+      "2026-11-23": 2,
+      "2026-11-27": 1
+    },
+    "/tallers/revelat-bn": {
+      "2026-11-23": 1,
+      "2026-11-25": 1,
+      "2026-11-28": 1
+    },
+    "/agenda": {
+      "2026-11-23": 2,
+      "2026-11-27": 1
+    },
+    "/es/contacte": {
+      "2026-11-25": 2,
+      "2026-11-27": 1
+    },
+    "/en/sobre": {
+      "2026-11-27": 1,
+      "2026-11-28": 1
+    },
+    "/tallers/retrat-gran-format": {
+      "2026-11-23": 1,
+      "2026-11-25": 1
+    },
+    "/es/tallers/revelat-bn": {
+      "2026-11-25": 1,
+      "2026-11-26": 1
+    },
+    "/en/tallers/caffenol": {
+      "2026-11-25": 1,
+      "2026-11-26": 1
+    },
+    "/en/tallers/iniciacio-revelat": {
+      "2026-11-25": 1,
+      "2026-11-27": 1
+    },
+    "/blog/caffenol-revelar-amb-cafe": {
+      "2026-11-23": 1,
+      "2026-11-25": 1
+    },
+    "/en/agenda": {
+      "2026-11-28": 2
+    },
+    "/es/agenda": {
+      "2026-11-24": 1,
+      "2026-11-28": 1
+    },
+    "/espais": {
+      "2026-11-25": 1,
+      "2026-11-26": 1
+    },
+    "/llumatics-web/en/tallers/fotollibre": {
+      "2026-11-26": 1
+    },
+    "/es/blog/postals-cianotipia-nadal": {
+      "2026-11-23": 1
+    },
+    "/tallers/quin-curs-em-conve": {
+      "2026-11-27": 1
+    },
+    "/en/tallers/wineol": {
+      "2026-11-27": 1
+    },
+    "/en/tallers/copies-en-paper": {
+      "2026-11-26": 1
+    },
+    "/es/tallers/revelat-i-positivat": {
+      "2026-11-24": 1
+    },
+    "/tallers/fonaments-iniciacio-puntual/privat": {
+      "2026-11-23": 1
+    },
+    "/en/tallers": {
+      "2026-11-28": 1
+    },
+    "/tallers/fotografia-de-carrer": {
+      "2026-11-23": 1
+    },
+    "/es/tallers/edicio-imatges-fotoquimiques": {
+      "2026-11-27": 1
+    },
+    "/tallers/edicio-imatges-fotoquimiques": {
+      "2026-11-28": 1
+    },
+    "/es/regala": {
+      "2026-11-27": 1
+    },
+    "/es/blog/caffenol-revelar-amb-cafe": {
+      "2026-11-25": 1
+    },
+    "/gracies": {
+      "2026-11-25": 1
+    },
+    "/tallers/iniciacio-revelat": {
+      "2026-11-27": 1
+    },
+    "/es/tallers/tutoria-fotografica": {
+      "2026-11-25": 1
+    },
+    "/en/espais": {
+      "2026-11-27": 1
+    },
+    "/regala": {
+      "2026-11-25": 1
+    },
+    "/tallers/hasselblad-500": {
+      "2026-11-26": 1
+    },
+    "/en": {
+      "2026-11-28": 1
+    },
+    "/en/contacte": {
+      "2026-11-27": 1
+    },
+    "/contacte": {
+      "2026-11-25": 1
+    }
+  },
+  "sections_daily": {
+    "tallers": {
+      "2026-11-23": 9,
+      "2026-11-24": 2,
+      "2026-11-25": 12,
+      "2026-11-26": 5,
+      "2026-11-27": 10,
+      "2026-11-28": 5
+    },
+    "inici": {
+      "2026-11-23": 3,
+      "2026-11-24": 4,
+      "2026-11-25": 4,
+      "2026-11-26": 4,
+      "2026-11-27": 2,
+      "2026-11-28": 1
+    },
+    "sobre": {
+      "2026-11-25": 1,
+      "2026-11-26": 2,
+      "2026-11-27": 4,
+      "2026-11-28": 1
+    },
+    "agenda": {
+      "2026-11-23": 2,
+      "2026-11-24": 1,
+      "2026-11-27": 1,
+      "2026-11-28": 3
+    },
+    "aprender-a-revelar": {
+      "2026-11-23": 4,
+      "2026-11-28": 1
+    },
+    "contacte": {
+      "2026-11-25": 3,
+      "2026-11-27": 2
+    },
+    "blog": {
+      "2026-11-23": 2,
+      "2026-11-25": 2
+    },
+    "espais": {
+      "2026-11-25": 1,
+      "2026-11-26": 1,
+      "2026-11-27": 1
+    },
+    "regala": {
+      "2026-11-25": 1,
+      "2026-11-27": 1
+    },
+    "llumatics-web": {
+      "2026-11-26": 1
+    },
+    "gracies": {
+      "2026-11-25": 1
+    }
+  },
+  "browsers": [
+    {
+      "name": "Chrome",
+      "id": "Chrome",
+      "count": 68
+    },
+    {
+      "name": "Safari",
+      "id": "Safari",
+      "count": 31
+    },
+    {
+      "name": "Firefox",
+      "id": "Firefox",
+      "count": 4
+    }
+  ],
+  "systems": [
+    {
+      "name": "macOS",
+      "id": "macOS",
+      "count": 33
+    },
+    {
+      "name": "Android",
+      "id": "Android",
+      "count": 27
+    },
+    {
+      "name": "iOS",
+      "id": "iOS",
+      "count": 21
+    },
+    {
+      "name": "Windows",
+      "id": "Windows",
+      "count": 17
+    },
+    {
+      "name": "Linux",
+      "id": "Linux",
+      "count": 5
+    }
+  ],
+  "sizes": [
+    {
+      "name": "phone",
+      "id": "phone",
+      "count": 49
+    },
+    {
+      "name": "desktop",
+      "id": "desktop",
+      "count": 41
+    },
+    {
+      "name": "desktophd",
+      "id": "desktophd",
+      "count": 13
+    }
+  ],
+  "locations": [
+    {
+      "name": "Spain",
+      "id": "ES",
+      "count": 86
+    },
+    {
+      "name": "United States",
+      "id": "US",
+      "count": 8
+    },
+    {
+      "name": "United Kingdom",
+      "id": "GB",
+      "count": 3
+    },
+    {
+      "name": "Canada",
+      "id": "CA",
+      "count": 2
+    },
+    {
+      "name": "Netherlands",
+      "id": "NL",
+      "count": 2
+    },
+    {
+      "name": "Cyprus",
+      "id": "CY",
+      "count": 1
+    },
+    {
+      "name": "Italy",
+      "id": "IT",
+      "count": 1
+    }
+  ],
+  "refs": [
+    {
+      "name": "Google",
+      "id": "Google",
+      "count": 16
+    },
+    {
+      "name": "Desconegut",
+      "id": "Desconegut",
+      "count": 11
+    },
+    {
+      "name": "chatgpt.com",
+      "id": "chatgpt.com",
+      "count": 8
+    },
+    {
+      "name": "naubostik",
+      "id": "naubostik",
+      "count": 5
+    },
+    {
+      "name": "duckduckgo.com",
+      "id": "duckduckgo.com",
+      "count": 2
+    },
+    {
+      "name": "www.bing.com",
+      "id": "www.bing.com",
+      "count": 2
+    },
+    {
+      "name": "ig",
+      "id": "ig",
+      "count": 1
+    }
+  ]
+}
