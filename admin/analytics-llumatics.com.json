@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T01:24:55.236565Z",
+  "generated": "2026-12-06T18:27:27.240810Z",
   "period": {
     "start": "2025-12-06",
     "end": "2026-12-06"
@@ -3616,12 +3616,12 @@
     {
       "name": "Chrome",
       "id": "Chrome",
-      "count": 1582
+      "count": 1604
     },
     {
       "name": "Safari",
       "id": "Safari",
-      "count": 1100
+      "count": 1106
     },
     {
       "name": "Firefox",
@@ -3638,44 +3638,44 @@
     {
       "name": "macOS",
       "id": "macOS",
-      "count": 1150
+      "count": 1154
     },
     {
       "name": "Windows",
       "id": "Windows",
-      "count": 627
+      "count": 639
     },
     {
       "name": "iOS",
       "id": "iOS",
-      "count": 584
+      "count": 590
     },
     {
       "name": "Android",
       "id": "Android",
-      "count": 356
+      "count": 361
     },
     {
       "name": "Linux",
       "id": "Linux",
-      "count": 80
+      "count": 81
     }
   ],
   "sizes": [
     {
       "name": "desktop",
       "id": "desktop",
-      "count": 1385
+      "count": 1401
     },
     {
       "name": "phone",
       "id": "phone",
-      "count": 931
+      "count": 942
     },
     {
       "name": "desktophd",
       "id": "desktophd",
-      "count": 361
+      "count": 362
     },
     {
       "name": "tablet",
@@ -3687,7 +3687,7 @@
     {
       "name": "Spain",
       "id": "ES",
-      "count": 2011
+      "count": 2022
     },
     {
       "name": "Singapore",
@@ -3697,12 +3697,12 @@
     {
       "name": "United States",
       "id": "US",
-      "count": 139
+      "count": 141
     },
     {
       "name": "United Kingdom",
       "id": "GB",
-      "count": 45
+      "count": 51
     },
     {
       "name": "Germany",
@@ -3715,14 +3715,14 @@
       "count": 22
     },
     {
-      "name": "Colombia",
-      "id": "CO",
-      "count": 19
-    },
-    {
       "name": "Brazil",
       "id": "BR",
-      "count": 18
+      "count": 21
+    },
+    {
+      "name": "Colombia",
+      "id": "CO",
+      "count": 20
     },
     {
       "name": "Finland",
@@ -3740,6 +3740,11 @@
       "count": 15
     },
     {
+      "name": "Vietnam",
+      "id": "VN",
+      "count": 14
+    },
+    {
       "name": "France",
       "id": "FR",
       "count": 13
@@ -3752,11 +3757,6 @@
     {
       "name": "Netherlands",
       "id": "NL",
-      "count": 13
-    },
-    {
-      "name": "Vietnam",
-      "id": "VN",
       "count": 13
     }
   ],
