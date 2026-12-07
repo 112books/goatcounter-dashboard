@@ -1,0 +1,214 @@
+{
+  "generated": "2026-12-07T20:24:10.395259Z",
+  "period": {
+    "start": "2026-11-30",
+    "end": "2026-12-06"
+  },
+  "total": 0,
+  "total_unique": 0,
+  "hits_by_day": [],
+  "hits": [],
+  "by_section": {},
+  "pages_daily": {},
+  "sections_daily": {},
+  "browsers": [
+    {
+      "name": "Chrome",
+      "id": "Chrome",
+      "count": 122
+    },
+    {
+      "name": "Safari",
+      "id": "Safari",
+      "count": 17
+    }
+  ],
+  "systems": [
+    {
+      "name": "Windows",
+      "id": "Windows",
+      "count": 92
+    },
+    {
+      "name": "Android",
+      "id": "Android",
+      "count": 20
+    },
+    {
+      "name": "iOS",
+      "id": "iOS",
+      "count": 16
+    },
+    {
+      "name": "macOS",
+      "id": "macOS",
+      "count": 10
+    },
+    {
+      "name": "Linux",
+      "id": "Linux",
+      "count": 1
+    }
+  ],
+  "sizes": [
+    {
+      "name": "desktop",
+      "id": "desktop",
+      "count": 100
+    },
+    {
+      "name": "phone",
+      "id": "phone",
+      "count": 36
+    },
+    {
+      "name": "desktophd",
+      "id": "desktophd",
+      "count": 2
+    },
+    {
+      "name": "tablet",
+      "id": "tablet",
+      "count": 1
+    }
+  ],
+  "locations": [
+    {
+      "name": "Spain",
+      "id": "ES",
+      "count": 82
+    },
+    {
+      "name": "United States",
+      "id": "US",
+      "count": 15
+    },
+    {
+      "name": "United Kingdom",
+      "id": "GB",
+      "count": 8
+    },
+    {
+      "name": "Brazil",
+      "id": "BR",
+      "count": 6
+    },
+    {
+      "name": "Colombia",
+      "id": "CO",
+      "count": 4
+    },
+    {
+      "name": "Vietnam",
+      "id": "VN",
+      "count": 4
+    },
+    {
+      "name": "Belgium",
+      "id": "BE",
+      "count": 3
+    },
+    {
+      "name": "France",
+      "id": "FR",
+      "count": 3
+    },
+    {
+      "name": "Ecuador",
+      "id": "EC",
+      "count": 2
+    },
+    {
+      "name": "Indonesia",
+      "id": "ID",
+      "count": 2
+    },
+    {
+      "name": "Kuwait",
+      "id": "KW",
+      "count": 2
+    },
+    {
+      "name": "Argentina",
+      "id": "AR",
+      "count": 1
+    },
+    {
+      "name": "Azerbaijan",
+      "id": "AZ",
+      "count": 1
+    },
+    {
+      "name": "Japan",
+      "id": "JP",
+      "count": 1
+    },
+    {
+      "name": "Mexico",
+      "id": "MX",
+      "count": 1
+    },
+    {
+      "name": "Malaysia",
+      "id": "MY",
+      "count": 1
+    },
+    {
+      "name": "Thailand",
+      "id": "TH",
+      "count": 1
+    },
+    {
+      "name": "Turkey",
+      "id": "TR",
+      "count": 1
+    },
+    {
+      "name": "South Africa",
+      "id": "ZA",
+      "count": 1
+    }
+  ],
+  "refs": [
+    {
+      "name": "Desconegut",
+      "id": "Desconegut",
+      "count": 38
+    },
+    {
+      "name": "Google",
+      "id": "Google",
+      "count": 8
+    },
+    {
+      "name": "chatgpt.com",
+      "id": "chatgpt.com",
+      "count": 3
+    },
+    {
+      "name": "naubostik",
+      "id": "naubostik",
+      "count": 3
+    },
+    {
+      "name": "naubostik.com",
+      "id": "naubostik.com",
+      "count": 2
+    },
+    {
+      "name": "Email",
+      "id": "Email",
+      "count": 1
+    },
+    {
+      "name": "www.bing.com",
+      "id": "www.bing.com",
+      "count": 1
+    },
+    {
+      "name": "www.facebook.com",
+      "id": "www.facebook.com",
+      "count": 1
+    }
+  ]
+}
