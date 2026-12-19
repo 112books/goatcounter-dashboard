@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T13:46:30.966763Z",
+  "generated": "2026-12-19T18:00:36.198532Z",
   "period": {
     "start": "2025-12-19",
     "end": "2026-12-19"
@@ -3920,12 +3920,12 @@
     {
       "name": "Chrome",
       "id": "Chrome",
-      "count": 1828
+      "count": 1830
     },
     {
       "name": "Safari",
       "id": "Safari",
-      "count": 1185
+      "count": 1190
     },
     {
       "name": "Firefox",
@@ -3952,12 +3952,12 @@
     {
       "name": "iOS",
       "id": "iOS",
-      "count": 636
+      "count": 641
     },
     {
       "name": "Android",
       "id": "Android",
-      "count": 401
+      "count": 403
     },
     {
       "name": "Linux",
@@ -3979,7 +3979,7 @@
     {
       "name": "phone",
       "id": "phone",
-      "count": 1028
+      "count": 1031
     },
     {
       "name": "desktophd",
@@ -3989,14 +3989,14 @@
     {
       "name": "tablet",
       "id": "tablet",
-      "count": 123
+      "count": 127
     }
   ],
   "locations": [
     {
       "name": "Spain",
       "id": "ES",
-      "count": 2266
+      "count": 2273
     },
     {
       "name": "Singapore",
