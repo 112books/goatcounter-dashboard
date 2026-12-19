@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T01:50:26.661843Z",
+  "generated": "2026-12-19T07:20:50.028103Z",
   "period": {
     "start": "2025-12-19",
     "end": "2026-12-19"
@@ -3925,7 +3925,7 @@
     {
       "name": "Safari",
       "id": "Safari",
-      "count": 1184
+      "count": 1185
     },
     {
       "name": "Firefox",
@@ -3942,7 +3942,7 @@
     {
       "name": "macOS",
       "id": "macOS",
-      "count": 1250
+      "count": 1251
     },
     {
       "name": "Windows",
@@ -3974,7 +3974,7 @@
     {
       "name": "desktop",
       "id": "desktop",
-      "count": 1596
+      "count": 1597
     },
     {
       "name": "phone",
