@@ -116,6 +116,23 @@ def main():
             hits_pages[path] = hits_pages.get(path, 0) + path_total
 
     hits_by_day_list = [{"date": k, "count": v} for k, v in sorted(hits_by_day.items())]
+
+    # Total i serie diaria reals de /stats/total: /stats/hits nomes retorna les
+    # 100 pagines mes visitades i la seva suma queda curta.
+    _td = safe_get(raw, "total_data") or {}
+    _tdays = {}
+    for _st in (_td.get("stats") or []):
+        _d = str(_st.get("day") or "")[:10]
+        if len(_d) == 10:
+            _tdays[_d] = int(_st.get("daily") or 0)
+    if _tdays:
+        _first = next((d for d, c in sorted(_tdays.items()) if c > 0), None)
+        hits_by_day_list = [
+            {"date": d, "count": c} for d, c in sorted(_tdays.items())
+            if _first is None or d >= _first
+        ]
+    if _td.get("total"):
+        total = int(_td["total"])
     hits_top = sorted(
         [{"path": k, "count": v} for k, v in hits_pages.items()],
         key=lambda x: x["count"], reverse=True

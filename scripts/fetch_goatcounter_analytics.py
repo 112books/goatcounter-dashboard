@@ -46,14 +46,23 @@ def fetch_analytics(gc_site: str, gc_token: str, days: int = 7) -> dict:
     now = datetime.now(timezone.utc)
     end = (now - timedelta(days=1)).strftime("%Y-%m-%d")
     start = (now - timedelta(days=days)).strftime("%Y-%m-%d")
-    params = {"start": start, "end": end, "limit": 50}
+# /stats/total no accepta limit i es la font del total i de la serie diaria;
+    # /stats/hits mai no retorna mes de 100 pagines.
+    params = {"start": start, "end": end}
+    hits_params = {**params, "limit": 100}
 
     # ── Hits per page ─────────────────────────────────────────────────────────
     try:
-        hits_raw = _gc_get(gc_site, gc_token, "/stats/hits", params).get("hits", [])
+        hits_raw = _gc_get(gc_site, gc_token, "/stats/hits", hits_params).get("hits", [])
     except Exception as exc:
         print(f"WARN: GoatCounter hits fetch failed: {exc}")
         hits_raw = []
+
+    try:
+        total_raw = _gc_get(gc_site, gc_token, "/stats/total", params)
+    except Exception as exc:
+        print(f"WARN: GoatCounter total fetch failed: {exc}")
+        total_raw = {}
 
     by_section: dict[str, int] = {}
     total = 0
@@ -94,6 +103,21 @@ def fetch_analytics(gc_site: str, gc_token: str, days: int = 7) -> dict:
         }
 
     hits_by_day_list = [{"date": k, "count": v} for k, v in sorted(hits_by_day.items())]
+
+    # Total i serie diaria reals de /stats/total (la suma per pagina queda curta).
+    if total_raw.get("total"):
+        total = int(total_raw["total"])
+    _tdays = {}
+    for _s in (total_raw.get("stats") or []):
+        _d = str(_s.get("day") or "")[:10]
+        if len(_d) == 10:
+            _tdays[_d] = int(_s.get("daily") or 0)
+    if _tdays:
+        _first = next((d for d, c in sorted(_tdays.items()) if c > 0), None)
+        hits_by_day_list = [
+            {"date": d, "count": c} for d, c in sorted(_tdays.items())
+            if _first is None or d >= _first
+        ]
     hits_top = sorted(
         [{"path": k, "count": v} for k, v in hits_pages.items()],
         key=lambda x: x["count"],
