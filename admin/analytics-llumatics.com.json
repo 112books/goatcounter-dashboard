@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T11:29:57.044749Z",
+  "generated": "2026-12-20T16:40:52.160114Z",
   "period": {
     "start": "2025-12-20",
     "end": "2026-12-20"
@@ -3938,17 +3938,17 @@
     {
       "name": "Chrome",
       "id": "Chrome",
-      "count": 1836
+      "count": 1863
     },
     {
       "name": "Safari",
       "id": "Safari",
-      "count": 1206
+      "count": 1213
     },
     {
       "name": "Firefox",
       "id": "Firefox",
-      "count": 111
+      "count": 112
     },
     {
       "name": "Desconegut",
@@ -3960,7 +3960,7 @@
     {
       "name": "macOS",
       "id": "macOS",
-      "count": 1264
+      "count": 1284
     },
     {
       "name": "Windows",
@@ -3970,12 +3970,12 @@
     {
       "name": "iOS",
       "id": "iOS",
-      "count": 648
+      "count": 650
     },
     {
       "name": "Android",
       "id": "Android",
-      "count": 405
+      "count": 418
     },
     {
       "name": "Linux",
@@ -3992,12 +3992,12 @@
     {
       "name": "desktop",
       "id": "desktop",
-      "count": 1610
+      "count": 1630
     },
     {
       "name": "phone",
       "id": "phone",
-      "count": 1040
+      "count": 1055
     },
     {
       "name": "desktophd",
@@ -4014,7 +4014,7 @@
     {
       "name": "Spain",
       "id": "ES",
-      "count": 2286
+      "count": 2301
     },
     {
       "name": "Singapore",
@@ -4037,6 +4037,11 @@
       "count": 35
     },
     {
+      "name": "France",
+      "id": "FR",
+      "count": 29
+    },
+    {
       "name": "Argentina",
       "id": "AR",
       "count": 25
@@ -4045,11 +4050,6 @@
       "name": "Brazil",
       "id": "BR",
       "count": 25
-    },
-    {
-      "name": "France",
-      "id": "FR",
-      "count": 23
     },
     {
       "name": "Colombia",
@@ -4067,6 +4067,11 @@
       "count": 18
     },
     {
+      "name": "Portugal",
+      "id": "PT",
+      "count": 18
+    },
+    {
       "name": "Poland",
       "id": "PL",
       "count": 16
@@ -4080,11 +4085,6 @@
       "name": "Netherlands",
       "id": "NL",
       "count": 14
-    },
-    {
-      "name": "Mexico",
-      "id": "MX",
-      "count": 13
     }
   ],
   "refs": [
